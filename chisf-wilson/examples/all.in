@@ -1,0 +1,29 @@
+gauge_action wilson
+L 4
+theta 0.5
+m0 0
+mc 0
+zf 1
+ds 0.5
+csw 1
+diag_g 1
+read_f 0
+comp_par 0
+
+g1 1
+l1 1
+gX 1
+gV 1
+lV 1
+GA 1
+GB 1
+GkA 1
+GkB 1
+
+flav1 1
+flav2 1
+flav3 1
+flav4 2
+bil_type 4
+corr_type 3
+k_dir 1
